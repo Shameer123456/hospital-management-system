@@ -1,0 +1,11 @@
+# DB credentials
+includes/db.php
+
+# Uploads folder (patient data)
+uploads/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
