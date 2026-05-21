@@ -2,6 +2,8 @@
 
 A role-based hospital management web application built with PHP and MySQL. Built solo as a full-stack project — no starter templates or frameworks, written from scratch.
 
+**Demo video:** https://shu.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=0f6d3567-d3ba-4024-b056-b2d800dc9052
+
 ## Features
 
 - **Role-based authentication** — four distinct roles: Admin, Doctor, Lab Technician, and Patient, each with their own dashboard and access restrictions
