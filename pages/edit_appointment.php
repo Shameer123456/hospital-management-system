@@ -3,7 +3,7 @@ ob_start();  // Start output buffering
 
 session_start();
 if (!isset($_SESSION["staff_id"]) || ($_SESSION["role_id"] != 1 && $_SESSION["role_id"] != 2)) {
-    header("Location: ../login.php");
+    header("Location: login.php");
     exit;
 }
 

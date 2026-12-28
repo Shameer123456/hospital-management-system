@@ -4,7 +4,7 @@ include('../includes/db.php');
 
 // Optional: Restrict access to certain roles if needed
 if (!isset($_SESSION["staff_id"])) {
-    header("Location: ../login.php");
+    header("Location: login.php");
     exit;
 }
 

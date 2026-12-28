@@ -3,7 +3,7 @@ session_start();
 
 // Check if user is logged in and has admin role
 if (!isset($_SESSION["staff_id"]) || $_SESSION["role_id"] != 1) {
-    header("Location: ../login.php");
+    header("Location: login.php");
     exit;
 }
 

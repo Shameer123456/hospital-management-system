@@ -53,7 +53,7 @@ $role_id = $_SESSION['role_id'] ?? null;
                             <a class="nav-link text-danger" href="/hmss/logout.php">Logout</a>
                         </li>
                         <?php else: ?>
-                        <li class="nav-item"><a class="nav-link" href="/hmss/login.php">Login</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/hmss/pages/login.php">Login</a></li>
                         <?php endif; ?>
                     </ul>
                 </div>

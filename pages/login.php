@@ -20,8 +20,8 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         if ($result && $result->num_rows === 1) {
             $user = $result->fetch_assoc();
 
-            // NOTE: Replace this with password_verify() if using hashed passwords
-            if ($password === $user['password']) {
+            if (password_verify($password, $user['password'])) {
+                session_regenerate_id(true);
                 $_SESSION["staff_id"] = $user["staff_id"];
                 $_SESSION["username"] = $user["username"];
                 $_SESSION["role_id"] = $user["role_id"];

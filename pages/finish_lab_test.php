@@ -3,7 +3,7 @@ session_start();
 
 // Ensure the user is logged in and has the correct role
 if (!isset($_SESSION["staff_id"]) || $_SESSION["role_id"] != 1 && $_SESSION["role_id"] != 3) {
-    header("Location: ../login.php");
+    header("Location: login.php");
     exit;
 }
 

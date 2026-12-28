@@ -282,16 +282,16 @@ CREATE TABLE `staff` (
 --
 
 INSERT INTO `staff` (`staff_id`, `first_name`, `last_name`, `role_id`, `contact_info`, `salary`, `username`, `password`) VALUES
-(1, 'John', 'Doe', 1, '1234567890', '80000.00', 'johndoe', 'pass123'),
-(2, 'Alice', 'Smith', 2, '0987654321', '120000.00', 'alicesmith', 'docpass'),
-(3, 'Bob', 'Johnson', 3, '1112223333', '60000.00', 'bobjohn', 'lab123'),
-(4, 'Carol', 'White', 4, '4445556666', '0.00', 'carolwhite', 'patient1'),
-(5, 'David', 'Lee', 2, '7778889999', '130000.00', 'davidlee', 'doc456'),
-(6, 'Eva', 'Brown', 3, '0001112222', '58000.00', 'evabrown', 'lab456'),
-(7, 'Frank', 'Black', 4, '3334445555', '0.00', 'frankblack', 'patient2'),
-(8, 'Grace', 'Green', 1, '6667778888', '85000.00', 'gracegreen', 'admin1'),
-(9, 'Hank', 'Miller', 2, '9990001111', '110000.00', 'hankmiller', 'doc789'),
-(10, 'Ivy', 'Taylor', 3, '2223334444', '62000.00', 'ivytaylor', 'lab789');
+(1, 'John', 'Doe', 1, '1234567890', '80000.00', 'johndoe', '$2y$10$mClLhXwzvz3OA9Lwl6I39eaCJ4JeGo0hbefS6dXYADTNa0yOvazu.'),
+(2, 'Alice', 'Smith', 2, '0987654321', '120000.00', 'alicesmith', '$2y$10$4Y6KZcbCDNPq2ln1F0ywMutq7RZ2tawiRYlCwWZfeSFTC8CVMXuyu'),
+(3, 'Bob', 'Johnson', 3, '1112223333', '60000.00', 'bobjohn', '$2y$10$vOhirGBcuruiTf5R49nPPuMv2dHv35q.WmqvWpSKYh7OYWzHCZDM.'),
+(4, 'Carol', 'White', 4, '4445556666', '0.00', 'carolwhite', '$2y$10$dQz0uFiKKUfLk5Cj4Rq6o.K4h6KmICXlCT0Se3Upqtm9RuIAj/5ke'),
+(5, 'David', 'Lee', 2, '7778889999', '130000.00', 'davidlee', '$2y$10$YNjm8r44oaslXtw7Swkby.FuPOBJCo7ciyHMgWAVHiFdYANnhKEW.'),
+(6, 'Eva', 'Brown', 3, '0001112222', '58000.00', 'evabrown', '$2y$10$cc0/vvEBj7AIhatpi.RsY.KpRE9hEF6dCpjgoa5PGEuqYIKe4nGl2'),
+(7, 'Frank', 'Black', 4, '3334445555', '0.00', 'frankblack', '$2y$10$RS4EwGiSCMDYZqx9a/gQhu6LXmFCj43bWXp3cMG8P8YlYs6YPo8uO'),
+(8, 'Grace', 'Green', 1, '6667778888', '85000.00', 'gracegreen', '$2y$10$8ON/gvVyjNskgK99XfDXbeN9n79XYT6PCzqG.w.M2/l/ja9XoA1dW'),
+(9, 'Hank', 'Miller', 2, '9990001111', '110000.00', 'hankmiller', '$2y$10$uIkaL8aQnnhSsUtmcoSuWOa/VxX1wfACj.BO0f0GbissL0y.fIVeW'),
+(10, 'Ivy', 'Taylor', 3, '2223334444', '62000.00', 'ivytaylor', '$2y$10$c5QQrfozZ2NWS.NF4UTkN.3.Qe9K8x5hIR44ONUD0sQm2.Y2Pcz1i');
 
 --
 -- Indexes for dumped tables

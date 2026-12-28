@@ -12,7 +12,7 @@ A role-based hospital management web application built with PHP and MySQL. Built
 - **Prescriptions** — doctors can prescribe medication linked directly to appointments
 - **Lab tests** — request, start, and complete lab test workflows with lab technician dashboards
 - **Staff management** — admin panel to manage users, roles, and access
-- **Session-based PHP authentication** throughout
+- **Session-based PHP authentication** throughout, with bcrypt-hashed staff passwords
 
 ## Tech Stack
 
@@ -26,13 +26,13 @@ A role-based hospital management web application built with PHP and MySQL. Built
 ```
 /
 ├── index.php               # Entry point / redirect to login
-├── login.php               # Auth with role-based redirect
 ├── logout.php
 ├── includes/
-│   ├── db.php              # DB connection
+│   ├── db.example.php      # Copy to db.php and add your DB details
 │   ├── header.php
 │   └── footer.php
 ├── pages/
+│   ├── login.php           # Auth with role-based redirect
 │   ├── dashboard.php       # Admin dashboard
 │   ├── doctor_dashboard.php
 │   ├── lab_dashboard.php
@@ -52,10 +52,14 @@ A role-based hospital management web application built with PHP and MySQL. Built
 
 1. Clone the repo
 2. Import `hms.sql` into MySQL via phpMyAdmin
-3. Update `includes/db.php` with your local DB credentials
-4. Serve with XAMPP — point the root at this folder
+3. Copy `includes/db.example.php` to `includes/db.php` and add your local DB credentials
+4. Serve with XAMPP — put this folder in `htdocs` and name it `hmss`
 5. Go to `localhost/hmss` and log in
+
+On Linux, set `lower_case_table_names=1` in MySQL, because the queries and the schema use different capitals in table names.
 
 ## Context
 
 Built as a solo university project for the Databases & Web module at Sheffield Hallam University. Demonstrates: relational database design, PHP session authentication, role-based access control, and full CRUD across linked entities.
+
+All patients and staff in `hms.sql` are made-up sample data. Demo logins all use the password `demo1234`: `johndoe` (admin), `alicesmith` (doctor), `bobjohn` (lab technician).
